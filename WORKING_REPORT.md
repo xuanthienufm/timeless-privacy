@@ -1,9 +1,10 @@
 # Timeless privacy site — current snapshot
 
-Updated 2026-11-15T12:24:13+07:00.
+Updated 2026-12-04T15:06:39.779272+07:00.
 
-- Identity: public GitHub xuanthienufm/timeless-privacy, branch main, updated through GitHub API. Privacy-only repository; never add app source, keys, reviewer credentials, local filesystem paths or photos.
-- Current task: sync EN/VI privacy for Timeless58 official optional Fujifilm LUT download, alongside existing Sony download. index.html/en.html English; vi.html Vietnamese. Dated15Nov2026, support tesseractlab.studio@gmail.com.
-- Content: user-initiated Sony/Fujifilm CDN downloads may expose technical request information to the publisher/CDN; no photo/EXIF/filename upload. Existing billing,5freeexports,3dayeligiblemonthlytrial and24hmonthlyofflinecache disclosures preserved.
-- QA: Published content commit df75096100295187b6420f94dd567ef42adc8223. All three HTTPS Pages URLs returned200 and matched source bytes exactly; Fuji CDN disclosure present. English5478bytes, Vietnamese6487bytes. No scripts/images or private app data.
-- Backout: previous head d7b765cf8bd25ad6464ce09b76c79ff391dd526a; preserve prior entries. Latest [privacy-004](docs/working-log/2026-11.md#privacy-004).
+- Identity: public GitHub xuanthienufm/timeless-privacy, branch main; privacy-only static Pages site. Never include app source, keys, private paths, reviewer codes or customer data.
+- Active request: accompanying Timeless82/0.36.9 trial/monthly→Lifetime flow. English index.html/en.html and Vietnamese vi.html synchronized from the app legal text, dated4December2026.
+- Disclosures: explicit-consent renewal-stop request sends signed receipt/token/request ID transiently through Cloudflare to Google Play before Lifetime checkout. No server retention or receipt/token logging; technical metadata and token hash rate limiting explained. Remaining access retained; failed Lifetime checkout leaves renewal stopped; no automatic refund.
+- Existing local photo processing, Google payments, optional publisher/R2 downloads, push/in-app notification choice and other on-device features retained from current app policy. Support tesseractlab.studio@gmail.com.
+- Validation: HTML generated from exact current app text; escaped plain-text paragraphs, existing CSS, no scripts/images. Source assets SHA256 recorded in latest log. Live200/byte-parity verification follows publication.
+- Backout: previous public head dee488eaab51cb9031a455922d3fbdc3268bf2d4. Preserve earlier logs. Latest [privacy-005](docs/working-log/2026-12.md#privacy-005), previous [November](docs/working-log/2026-11.md).
