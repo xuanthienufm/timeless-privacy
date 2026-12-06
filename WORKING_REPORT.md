@@ -1,10 +1,10 @@
 # Timeless privacy site — current snapshot
 
-Updated 2026-12-05T19:25:38+07:00.
+Updated 2026-12-06T22:01:59+07:00. Latest [privacy-008](docs/working-log/2026-12.md#privacy-008).
 
-- Identity: public GitHub xuanthienufm/timeless-privacy, branch main; privacy-only static Pages site. Never publish app source, credentials or customer data.
-- Active update: Timeless88/0.37.3 billing reconciliation and private publisher dashboard. English index.html/en.html and Vietnamese vi.html synchronized from the app legal text, dated5December2026.
-- Disclosures: completed signed receipt sync; random per-install billing profile; Google-verified pseudonymous transaction history in Cloudflare D1; encrypted reconciliation tokens with90day expired-monthly/unknown and400day Lifetime operational retention; retained accounting history and publisher-private Telegram order alerts. Explicit renewal-stop consent and remaining access behavior are preserved. This supersedes the earlier no-server-retention claim.
-- Photos, EXIF, photo filenames and editing settings stay outside billing requests. No card, bank or Google-password data is collected. Support tesseractlab.studio@gmail.com.
-- Validation: static escaped policy paragraphs, existing CSS, no scripts/images or credentials. Source parity checked locally. All three live HTTPS pages verified200/byte-identical on5December2026 at19:25:38+07:00: English11,453B, Vietnamese14,798B.
-- Prior public head 20dbb1d986dec4338bd44309c807bb9a803e8589; preserve old entries. Latest [privacy-007](docs/working-log/2026-12.md#privacy-007), previous [November](docs/working-log/2026-11.md).
+- Identity: public xuanthienufm/timeless-privacy, branch main; static privacy-only Pages. Never publish app source, credentials, private paths or customer records.
+- Current update: Timeless92/0.38.3optional foreground usage statistics, off by default. ENindex/en.html and VIvi.html match app legal text dated6December2026. Prior public pages already included the three-export offline allowance; earlier snapshot referred88and is superseded here.
+- Added: random activity installation ID/build over HTTPS to Cloudflare, HMAC/hour records,35day activity/90day inactive-install retention, approximate participating-installation counts, aggregate-only private Telegram Live reports. No offline backlog, images/edits/device/ad/billing linkage or FirebaseAnalytics. Opt-out/background cancel subsequent pulses; in-flight request/five-minute window explained.
+- Existing three-export quota, billing reconciliation, encrypted operational token retention, explicit renewal-stop consent, publisher downloads and optional push remain. Photos/EXIF/filenames/edits stay local; no payment credentials collected. Contact tesseractlab.studio@gmail.com.
+- Local validation: escaped static HTML, no scripts/trackers/external fonts; byte parity with app policy source. Live HTTPS200/byte verification follows this publication; no claim it has already propagated. Prior head ea029c06a40c206b8eb4ac81f9ac74bba34501e9.
+- Preserve history; [December](docs/working-log/2026-12.md), [November](docs/working-log/2026-11.md).
