@@ -1,10 +1,10 @@
 # Timeless privacy site — current snapshot
 
-Updated 2026-12-06T22:01:59+07:00. Latest [privacy-009](docs/working-log/2026-12.md#privacy-009).
+Updated 2026-12-06T22:40:35+07:00. Latest [privacy-010](docs/working-log/2026-12.md#privacy-010).
 
-- Identity: public xuanthienufm/timeless-privacy, branch main; static privacy-only Pages. Never publish app source, credentials, private paths or customer records.
-- Current update: Timeless92/0.38.3optional foreground usage statistics, off by default. ENindex/en.html and VIvi.html match app legal text dated6December2026. Prior public pages already included the three-export offline allowance; earlier snapshot referred88and is superseded here.
-- Added: random activity installation ID/build over HTTPS to Cloudflare, HMAC/hour records,35day activity/90day inactive-install retention, approximate participating-installation counts, aggregate-only private Telegram Live reports. No offline backlog, images/edits/device/ad/billing linkage or FirebaseAnalytics. Opt-out/background cancel subsequent pulses; in-flight request/five-minute window explained.
-- Existing three-export quota, billing reconciliation, encrypted operational token retention, explicit renewal-stop consent, publisher downloads and optional push remain. Photos/EXIF/filenames/edits stay local; no payment credentials collected. Contact tesseractlab.studio@gmail.com.
-- Local validation: escaped static HTML, no scripts/trackers/external fonts; byte parity with app policy source. All3live HTTPS pages200/byte-exact verified 2026-12-06T22:14:07+07:00; source publication 13bdb64d88cb59fd6a24c71dcd02becb3694d06c. Prior head ea029c06a40c206b8eb4ac81f9ac74bba34501e9.
-- Preserve history; [December](docs/working-log/2026-12.md), [November](docs/working-log/2026-11.md).
+- Identity: public xuanthienufm/timeless-privacy/main; static privacy-only Pages. Never publish application source, credentials, private paths or customer records.
+- Current app: signed91/0.38.2. Owner chose GooglePlayConsole aggregates only. Unreleased92custom activity measurement was withdrawn; it was never shipped by the agent. All3policy pages restored byte-for-byte to pre-experiment91policy ea029c06a40c206b8eb4ac81f9ac74bba34501e9.
+- No added app-open/foreground-pulse collector. Existing purpose-scoped quota identifiers, signed receipt reconciliation, encrypted operational billing tokens and optional push remain disclosed. Local photo/EXIF/filename/edit processing retained. Support tesseractlab.studio@gmail.com.
+- Prior008–009describe an unreleased experiment, superseded by010without rewriting history. Both experimental activity tables verified empty after owned QA cleanup; no customer app release. No extra app update or App interactions declaration is required for91.
+- Validation: static escaped EN/VIHTML matches91source and previous public91pages, no scripts. Live HTTPS verification follows this commit. Prior head aedd6ab9cd232e755a0a68e353250aba2664e685.
+- Preserve logs: [December](docs/working-log/2026-12.md), [November](docs/working-log/2026-11.md).
